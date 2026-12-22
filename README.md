@@ -1,1 +1,1 @@
-<img src="doom.png" width="100%" alt="Doom at the console">
+<a href="https://github.com/MF-DEEV?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/draw-m.svg" width="100%"><img src="assets/draw.svg" align="top" alt="A comic panel draws itself: blue pencil, black ink, then color. Doom plays the synthesizer. The caption says: Software developer. An LED display on the console reads MF DEV."></picture></a>
